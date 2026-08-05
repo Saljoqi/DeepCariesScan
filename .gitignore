@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+*.zip
+deepcariesscan-main/DeepCariesScan/
+.env
+venv/
